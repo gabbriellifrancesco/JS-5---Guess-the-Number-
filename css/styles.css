@@ -1,0 +1,21 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css");
+
+.intro{
+    border: 3px solid black;
+    background-color: white;
+    margin: 50px auto 50px auto;
+    text-align: center;
+    width: 80vw;
+    padding: 20px;
+
+}
+.game{
+    background-color: white;
+    margin: 50px auto 50px auto;
+    text-align: center;
+    width: 80vw;
+    padding: 20px;
+}
+.nascosto{
+    display: none;
+}
